@@ -1,0 +1,15 @@
+(Post-Selection Bias in High-Throughput Screening)
+
+Post-Selection Bias (often called the Winner's Curse) is a statistical distortion where the top-performing candidates in a massive test look significantly better on paper than they actually are in real life.
+
+1. High-Throughput Screening (HTS)
+In drug discovery, HTS uses automated robotics to rapidly test tens or hundreds of thousands of chemical compounds against a disease target.
+
+2. The Random Noise Problem
+Every lab experiment contains random measurement noise (fluctuations in temperature, chemical concentration, or sensor readings). A compound's test score is a mix of its true drug potency plus random luck.
+
+3. Why the "Selection" Causes Bias
+When you pick only the top 1% highest-scoring compounds out of 100,000 candidates, you aren't just selecting the compounds with the highest true potency—you are systematically selecting the compounds that got lucky with positive measurement noise during that specific test.
+
+4. The "Post-Selection" Result
+When you isolate those winning compounds and test them again in follow-up experiments, their average performance almost always drops. The initial screening score artificially inflated their true value.
