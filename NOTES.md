@@ -44,44 +44,6 @@ Overview of key PyTDC dataset categories, schemas, and attribute formats.
 
 ---
 
-## 1. Single-Instance Predictions (`ADME`, `Tox`, `HTS`)
-
-Evaluates properties of individual molecular compounds in isolation (e.g., toxicity, solubility, assay activity).
-
-| Attribute | Data Type | Description | Example Value |
-| :--- | :--- | :--- | :--- |
-| **`Drug_ID`** | String | Unique compound identifier in standard chemical databases. | `"DB00316"` or `"CHEMBL25"` |
-| **`Drug`** | String (SMILES) | 2D molecular structure encoded as simplified text. | `"CC(=O)Nc1ccc(O)cc1"` |
-| **`Y`** | Integer / Float | Measured experimental result (binary classification or continuous metric). | `1` (Toxic) or `2.45` (Solubility) |
-
----
-
-## 2. Drug Response Predictions (`DrugRes`)
-
-Evaluates how specific chemical compounds interact with specific human biological cell lines.
-
-| Attribute | Data Type | Description | Example Value |
-| :--- | :--- | :--- | :--- |
-| **`Drug_ID`** | String | Unique compound identifier. | `"NSC-757797"` |
-| **`Drug`** | String (SMILES) | Chemical structure of the drug. | `"CN1C=NC2=C1C(=O)N..."` |
-| **`Cell Line_ID`** | String | Name or ID for the target biological cell line. | `"MCF7"` (Breast Cancer) |
-| **`Y`** | Float | Cell sensitivity score (such as IC50 concentration or AUC). | `1.84` |
-
----
-
-## 3. Clinical Trial Outcomes (`TrialOutcome` / `ClinicalTrial`)
-
-Tracks human clinical trial progression and approval endpoints for specific drug-disease pairings.
-
-| Attribute | Data Type | Description | Example Value |
-| :--- | :--- | :--- | :--- |
-| **`Drug_ID` / `Drug`** | String / SMILES | Identifier or chemical representation of the drug candidate. | `"DB00945"` |
-| **`Disease_ID` / `Disease`** | String | Standard MeSH or ICD-10 disease classification code. | `"D001943"` (Breast Neoplasms) |
-| **`Phase`** | Integer / String | Stage of the clinical trial. | `1`, `2`, or `3` |
-| **`Y`** | Binary (0 or 1) | Trial endpoint outcome. | `1` (Approved) or `0` (Failed) |
-
----
-
 # Application 1: Post-Selection Bias in High-Throughput Screening (HTS)
 
 ## 1. The Problem: Post-Selection Bias & The Winner's Curse
